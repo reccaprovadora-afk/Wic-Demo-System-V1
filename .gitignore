@@ -1,0 +1,12 @@
+herecat > .gitignore <<'EOF'
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite
+*.sqlite3
+wic-project/wic-clearance/.env
+wic-project/wic-clearance/wic_clearance.db
+wic-project/wic-clearance/wic/uploads/*
+EOF
